@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+prescription_01.jpg.jpeg
